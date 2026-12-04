@@ -1,0 +1,17 @@
+{
+  "name": "copytrade-wardel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Realtime Copy-Trade System (trade.syahbintang.site -> Bybit V5) with Exact Replica Portfolio Dashboard",
+  "scripts": {
+    "dev": "concurrently -n ENGINE,WEB -c cyan,green \"npm --prefix engine run dev\" \"npm --prefix web run dev\"",
+    "start": "concurrently -n ENGINE,WEB -c cyan,green \"npm --prefix engine run start\" \"npm --prefix web run start\"",
+    "build": "npm --prefix engine run build && npm --prefix web run build",
+    "test": "npm --prefix engine test",
+    "install:all": "npm install && npm --prefix engine install && npm --prefix web install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

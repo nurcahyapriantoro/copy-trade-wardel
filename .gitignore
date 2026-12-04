@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Next.js & TypeScript build outputs
+.next/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment & Secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+
+# Local SQLite database, logs & runtime locks
+data/
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.log.old
+*.lock
+
+# OS junk
+.DS_Store
+Thumbs.db
